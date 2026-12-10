@@ -1,6 +1,6 @@
 {
   "site_title": "Rowberrys Reading Reviews",
-  "source": "Rebuilt from goodreads_library_current.xlsx (336-book Goodreads export) on 2026-09-05. Columns Professional Rec / Adult Level / High School Level / Junior Rec / Do Not Recommend / Have-to-Read map to the site's shelves. Did-Not-Finish books and any 1–2★ book are placed in Do Not Recommend. The Recommend column's books were slotted onto shelves per Tyler's instructions (Sanderson / Feist / Lawhead / Temeraire / LOTR / King Raven / Grimnir → High School; Green Rider / Hungry Caterpillar / Where the Red Fern Grows → Junior; Four Seasons of Marriage / How Much Land Does a Man Need / KJV Bible → Adult).",
+  "source": "Rebuilt from goodreads_library_current.xlsx (336-book Goodreads export) on 2026-09-05. Columns Professional Rec / Adult Level / High School Level / Junior Rec / Do Not Recommend / Have-to-Read map to the site's shelves. Did-Not-Finish books and any 1–2★ book are placed in Do Not Recommend. The Recommend column's books were slotted onto shelves per Tyler's instructions (Sanderson / Feist / Lawhead / Temeraire / LOTR / King Raven / Grimnir → High School; Green Rider / Hungry Caterpillar / Where the Red Fern Grows → Junior; Four Seasons of Marriage / How Much Land Does a Man Need / KJV Bible → Adult). Updated 2026-12-09 from the live Goodreads 'read' shelf (9 new books, 8 new reviews, 1 rating change).",
   "notes": [
     "'have_to_read' = Goodreads 'Have-to-Read (Gold Border)' flag — the must-read standouts within a shelf.",
     "'rating' is Tyler's own 1–5 star rating; null means read but unrated.",
@@ -12,7 +12,7 @@
     {
       "id": "professional",
       "label": "Professional Recommendations",
-      "count": 20,
+      "count": 21,
       "books": [
         {
           "title": "Atomic Habits",
@@ -140,7 +140,7 @@
           "author": "William Stixrud",
           "rating": 5,
           "have_to_read": false,
-          "review": null
+          "review": "Great book, will try my best to follow teachings."
         },
         {
           "title": "Think Again",
@@ -155,13 +155,20 @@
           "rating": 5,
           "have_to_read": true,
           "review": null
+        },
+        {
+          "title": "The Whole-Brain Child",
+          "author": "Daniel J. Siegel",
+          "rating": 4,
+          "have_to_read": false,
+          "review": null
         }
       ]
     },
     {
       "id": "junior",
       "label": "Junior Recommendations",
-      "count": 70,
+      "count": 72,
       "books": [
         {
           "title": "Alcatraz Versus the Evil Librarians",
@@ -333,7 +340,7 @@
           "author": "Kristen Britain",
           "rating": 4,
           "have_to_read": false,
-          "review": null,
+          "review": "great read",
           "series": "Green Rider",
           "seriesIndex": 1
         },
@@ -618,7 +625,7 @@
         {
           "title": "The Last Olympian",
           "author": "Rick Riordan",
-          "rating": 5,
+          "rating": 4,
           "have_to_read": false,
           "review": null,
           "series": "Percy Jackson and the Olympians",
@@ -756,7 +763,7 @@
           "author": "Brandon Mull",
           "rating": 3,
           "have_to_read": false,
-          "review": null,
+          "review": "Ok book",
           "series": "Spirit Animals",
           "seriesIndex": 1
         },
@@ -768,13 +775,31 @@
           "review": "great book",
           "series": "Immortals",
           "seriesIndex": 1
+        },
+        {
+          "title": "Magician's Gambit",
+          "author": "David Eddings",
+          "rating": 4,
+          "have_to_read": false,
+          "review": null,
+          "series": "The Belgariad",
+          "seriesIndex": 3
+        },
+        {
+          "title": "Queen of Sorcery",
+          "author": "David Eddings",
+          "rating": 4,
+          "have_to_read": false,
+          "review": null,
+          "series": "The Belgariad",
+          "seriesIndex": 2
         }
       ]
     },
     {
       "id": "highschool",
       "label": "High School Level",
-      "count": 130,
+      "count": 132,
       "books": [
         {
           "title": "1984",
@@ -1056,7 +1081,7 @@
           "author": "John C. Maxwell",
           "rating": 3,
           "have_to_read": false,
-          "review": null
+          "review": "Good advice but overly wordy."
         },
         {
           "title": "Extreme Ownership",
@@ -1213,7 +1238,7 @@
           "author": "Robert Jordan",
           "rating": 3,
           "have_to_read": false,
-          "review": null,
+          "review": "man this is getting long...",
           "series": "The Wheel of Time",
           "seriesIndex": 6
         },
@@ -1505,7 +1530,7 @@
           "author": "James Dashner",
           "rating": 4,
           "have_to_read": false,
-          "review": null,
+          "review": "Not as good as first book",
           "series": "The Mortality Doctrine",
           "seriesIndex": 3
         },
@@ -1607,7 +1632,7 @@
           "author": "Yōko Ogawa",
           "rating": 4,
           "have_to_read": false,
-          "review": null
+          "review": "this book makes me very uncomfortable but I think that is the point. I couldn't help but think about how this ties into the experience of dementia patients."
         },
         {
           "title": "The Mirror of Fate",
@@ -1816,7 +1841,7 @@
           "author": "Stephen R. Lawhead",
           "rating": 4,
           "have_to_read": false,
-          "review": null,
+          "review": "Great series",
           "series": "King Raven",
           "seriesIndex": 3
         },
@@ -1889,13 +1914,31 @@
           "review": null,
           "series": "Hoid's Travails",
           "seriesIndex": 2
+        },
+        {
+          "title": "The Fires of December",
+          "author": "Brandon Sanderson",
+          "rating": 4,
+          "have_to_read": false,
+          "review": "Fantastic Hoid story added to the cosmere",
+          "series": "Hoid's Travails",
+          "seriesIndex": 3
+        },
+        {
+          "title": "Servant of the Crown",
+          "author": "Duncan M. Hamilton",
+          "rating": 4,
+          "have_to_read": false,
+          "review": null,
+          "series": "The Dragonslayer",
+          "seriesIndex": 3
         }
       ]
     },
     {
       "id": "adult",
       "label": "Adult Level",
-      "count": 38,
+      "count": 42,
       "books": [
         {
           "title": "All Systems Red",
@@ -2173,7 +2216,7 @@
           "author": "William Stixrud",
           "rating": 5,
           "have_to_read": false,
-          "review": null
+          "review": "Great book, will try my best to follow teachings."
         },
         {
           "title": "The Shadow of What Was Lost",
@@ -2208,13 +2251,47 @@
           "rating": 3,
           "have_to_read": false,
           "review": null
+        },
+        {
+          "title": "The Light of All That Falls",
+          "author": "James Islington",
+          "rating": 3,
+          "have_to_read": false,
+          "review": null,
+          "series": "The Licanius Trilogy",
+          "seriesIndex": 3
+        },
+        {
+          "title": "The Whole-Brain Child",
+          "author": "Daniel J. Siegel",
+          "rating": 4,
+          "have_to_read": false,
+          "review": null
+        },
+        {
+          "title": "Howling Dark",
+          "author": "Christopher Ruocchio",
+          "rating": 3,
+          "have_to_read": false,
+          "review": null,
+          "series": "The Sun Eater",
+          "seriesIndex": 2
+        },
+        {
+          "title": "Golden Son",
+          "author": "Pierce Brown",
+          "rating": 4,
+          "have_to_read": false,
+          "review": null,
+          "series": "Red Rising Saga",
+          "seriesIndex": 2
         }
       ]
     },
     {
       "id": "donotrecommend",
       "label": "Do Not Recommend",
-      "count": 32,
+      "count": 33,
       "books": [
         {
           "title": "A Broken Blade",
@@ -2481,6 +2558,13 @@
           "review": null,
           "series": "Infinity Cycle",
           "seriesIndex": 1
+        },
+        {
+          "title": "Blightfall",
+          "author": "Brandon Sanderson",
+          "rating": 1,
+          "have_to_read": false,
+          "review": "Not a fan of this one."
         }
       ]
     }
